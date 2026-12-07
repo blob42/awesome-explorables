@@ -95,6 +95,7 @@ Notable authors in the field include Bret Victor, Nicky Case, Vi Hart, Dan Shiff
 
 *[&#8593; top](#contents)*
 * [Compression Decompression](https://unwttng.com/compression-decompressed) - Or, Making Things Smaller: A Visual Introduction.
+* [Prediction Is Compression](https://frostbyrne.github.io/predict-explainer/) - Watch a context-mixing compressor predict text bit by bit, then step through arithmetic coding and Shannon's guessing game.
 * [Visualizing Algorithms](https://bost.ocks.org/mike/algorithms/) - Visualizing algorithms, by mike bostock.
 * [VisuAlgo](https://visualgo.net) - Interactive computer science algorithms and data structures.
 * [Quicksort](https://illustrated-algorithms.now.sh/quicksort) - The quicksort algorithm, illustrated with playing cards.
