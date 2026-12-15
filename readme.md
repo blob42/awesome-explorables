@@ -74,6 +74,7 @@ Notable authors in the field include Bret Victor, Nicky Case, Vi Hart, Dan Shiff
 * [Signal Decomposition](https://marimo.io/@public/signal-decomposition): Tutorial on breaking down complex time series signals using signal-decomp library.
 * [Interactive Matrices](https://marimo.io/p/@marimo/interactive-matrices): Demos including 2D slider, Gaussian distribution and PCA visualization.
 * [Immersive Linear Algebra](https://immersivemath.com/ila/index.html): The world's first linear algebra book with fully interactive figures. 
+* [Martian Academy Learn](https://martianacademy.github.io/learn/) - Free interactive course from school arithmetic to linear algebra, calculus, probability, ML and how LLMs work, with step-by-step visual widgets, practice and in-browser Python.
 
 
 
