@@ -169,6 +169,7 @@ Notable authors in the field include Bret Victor, Nicky Case, Vi Hart, Dan Shiff
 * [Waveforms](https://pudding.cool/2018/02/waveforms/) - Let's Learn About Waveforms.
 * [Math and Physics Applets](https://www.falstad.com/mathphysics.html) - Various interactive educational applets. By Paul Falstad.
 * [Electronics Circuit Simulator](https://www.falstad.com/circuit/) - Electronics circuit simulator also available in an offline version.
+* [Wi-Fi Lab](https://mm7382.github.io/pec-ai-agent-training/wifi-lab/?lang=en) - Explore simulated indoor radio propagation by moving a router, comparing frequencies and wall materials, and observing a signal-strength heatmap.
 
 
 ## Psychology
