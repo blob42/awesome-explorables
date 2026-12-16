@@ -184,7 +184,7 @@ Notable authors in the field include Bret Victor, Nicky Case, Vi Hart, Dan Shiff
 * [To Build A Better Ballot](http://ncase.me/ballot/) - an interactive guide to alternative voting systems
 * [Parable Of the Polygons](http://ncase.me/polygons/)  - Simulation about segregation and diversity.
 * [Who’ll Freeze First ?](http://noticing.co/on-size-and-warmth/) - Puzzle about size and staying warm.
-* * [Logistic Map](https://teachyourselfsystems.com/examples/logistic-map) - Interactive simulation of cycles, period doubling and chaos as the growth rate changes.
+* [Logistic Map](https://teachyourselfsystems.com/examples/logistic-map) - Interactive simulation of cycles, period doubling and chaos as the growth rate changes.
 * [Phantom Traffic](https://teachyourselfsystems.com/games/phantom-traffic) - Drive one car around a ring road and compare your run with the same road left alone.
 
 ## Creativity
