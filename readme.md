@@ -47,6 +47,7 @@ Notable authors in the field include Bret Victor, Nicky Case, Vi Hart, Dan Shiff
 * [Math Insight](http://mathinsight.org/) - Copious interactive diagrams and ingenious experiments with digital publishing.
 * [Circles Sines and Signals](http://jackschaedler.github.io/circles-sines-signals/) - Compact primer on digital signal processing.
 * [Epiplexis](https://epiplexis.xyz/) - Interactive videos on a variety of math topics
+* [HTML Concept Labs](https://goolw374-arch.github.io/html-concept-labs/) - Eight interactive explorables on convex optimization (convex sets, convex functions, epigraphs, sublevel sets, gradient descent).
 
 
 ### Statistics And Probability
