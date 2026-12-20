@@ -169,6 +169,7 @@ Notable authors in the field include Bret Victor, Nicky Case, Vi Hart, Dan Shiff
 * [Waveforms](https://pudding.cool/2018/02/waveforms/) - Let's Learn About Waveforms.
 * [Math and Physics Applets](https://www.falstad.com/mathphysics.html) - Various interactive educational applets. By Paul Falstad.
 * [Electronics Circuit Simulator](https://www.falstad.com/circuit/) - Electronics circuit simulator also available in an offline version.
+* [Six Little Lights](https://www.blackravenai.com/apps/circuit-quest/warm-ups/six-little-lights/) - Break a lamp and rewire six lights to see how a single failure affects series and parallel paths.
 
 
 ## Psychology
