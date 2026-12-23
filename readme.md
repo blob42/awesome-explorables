@@ -122,6 +122,7 @@ Notable authors in the field include Bret Victor, Nicky Case, Vi Hart, Dan Shiff
 * [Four Experiments in Handwriting with a Neural Network](http://distill.pub/2016/handwriting/)
 * [Confounding Variables](http://bl.ocks.org/jmahabal/raw/8f010c62112dec083b559cb047a51048/)
 * [Seam Carving Algorithm](https://huggingface.co/spaces/marimo-team/seam-carving): Content-aware image resizing technique preserving main image elements.
+* [llm-knobs](https://fournarin.github.io/llm-knobs/) - Interactive 3D lessons on how language models run: sampling, KV cache, quantization, MoE and RoPE.
 
 ### Programming
 *[&#8593; top](#contents)*
