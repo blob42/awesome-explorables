@@ -176,6 +176,7 @@ Notable authors in the field include Bret Victor, Nicky Case, Vi Hart, Dan Shiff
 * [The Evolution Of Trust](http://ncase.me/trust/)
 * [Hooked: how slot machines are designed to be addictive](https://www.theguardian.com/australia-news/datablog/ng-interactive/2017/sep/28/hooked-how-pokies-are-designed-to-be-addictive).
 * [How Uber Uses Psychological Tricks to Push Its Drivers’ Buttons](https://www.nytimes.com/interactive/2017/04/02/technology/uber-drivers-psychological-tricks.html?_r=0)
+* [HCI Lessons](https://yeqq.com.tr/hci) - Nineteen short experiments on how people see, remember, choose and point, from Fitts' law to change blindness.
 
 ## Systems And Thought Experiments
 *[&#8593; top](#contents)*
