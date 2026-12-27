@@ -133,6 +133,7 @@ Notable authors in the field include Bret Victor, Nicky Case, Vi Hart, Dan Shiff
 * [gamejolt.com](http://gamejolt.com/games/the-stranger-loop/10679) - Topology, via asteroids, narrated.
 * [Interactive Introduction To Quantum Computing](http://davidbkemp.github.io/QuantumComputingArticle/)
 * [The Book Of Shaders](https://thebookofshaders.com/) - Gentle step-by-step guide to fragment shaders.
+* [Animating a Gecko Walk](https://launcher.charsi.cc/guides/gecko-walk) - Scrub through a walk cycle to see how a procedural animation plants each foot and bends the tail.
 * [What is code?](http://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/)
 * [Algojammer](https://github.com/ChrisKnott/Algojammer) - An experimental code editor for writing algorithms
 
