@@ -169,6 +169,10 @@ Notable authors in the field include Bret Victor, Nicky Case, Vi Hart, Dan Shiff
 * [Waveforms](https://pudding.cool/2018/02/waveforms/) - Let's Learn About Waveforms.
 * [Math and Physics Applets](https://www.falstad.com/mathphysics.html) - Various interactive educational applets. By Paul Falstad.
 * [Electronics Circuit Simulator](https://www.falstad.com/circuit/) - Electronics circuit simulator also available in an offline version.
+* [scrollfx](https://scrollfx-ui.vercel.app/effects) - Line drawings of machines that run forwards and backwards as you scroll, with the moving parts named.
+  * [Four-Stroke Engine](https://scrollfx-ui.vercel.app/effects/piston)
+  * [Clock Escapement](https://scrollfx-ui.vercel.app/effects/escapement)
+  * [Newton's Cradle](https://scrollfx-ui.vercel.app/effects/cradle)
 
 
 ## Psychology
