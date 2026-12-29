@@ -47,7 +47,7 @@ Notable authors in the field include Bret Victor, Nicky Case, Vi Hart, Dan Shiff
 * [Math Insight](http://mathinsight.org/) - Copious interactive diagrams and ingenious experiments with digital publishing.
 * [Circles Sines and Signals](http://jackschaedler.github.io/circles-sines-signals/) - Compact primer on digital signal processing.
 * [Epiplexis](https://epiplexis.xyz/) - Interactive videos on a variety of math topics
-
+* [Moving Math](https://moving-math.pjstack.dev/) - Ten pieces of math you can play with, computed live in your browser: Fourier series writing your name, double pendulums, the Hopf fibration, and Julia sets.
 
 ### Statistics And Probability
 *[&#8593; top](#contents)*
