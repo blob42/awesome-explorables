@@ -103,6 +103,7 @@ Notable authors in the field include Bret Victor, Nicky Case, Vi Hart, Dan Shiff
 * [Promisees](http://bevacqua.github.io/promisees/) - Promise visualization playground for the adventurous.
 * [Back to the Future of Handwriting Recognition](http://jackschaedler.github.io/handwriting-recognition/) - Active Essay Revisiting the GRAIL Handwriting Recognizer.
 * [Bloom Filters](https://www.jasondavies.com/bloomfilter/) 
+* [HNSW graphs and vector search](https://pokethestack.dev/hnsw-vector-search/) - Interactive explanation of graph construction and approximate nearest-neighbor search.
 * [Calculating The Intersection Area of 3+ Circles](http://www.benfrederickson.com/calculating-the-intersection-of-3-or-more-circles/)
 * [Line-intersection](http://bl.ocks.org/1wheel/464141fe9b940153e636) - Responsive parallel representations for the Bentley–Ottmann algorithm. 
 * [Split Packing: An Algorithm for Packing Circles with up to Critical Density](https://morr.cc/split-packing/)
