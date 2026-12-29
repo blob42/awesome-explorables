@@ -169,6 +169,7 @@ Notable authors in the field include Bret Victor, Nicky Case, Vi Hart, Dan Shiff
 * [Waveforms](https://pudding.cool/2018/02/waveforms/) - Let's Learn About Waveforms.
 * [Math and Physics Applets](https://www.falstad.com/mathphysics.html) - Various interactive educational applets. By Paul Falstad.
 * [Electronics Circuit Simulator](https://www.falstad.com/circuit/) - Electronics circuit simulator also available in an offline version.
+* [Which Way Is Down in a Turning Plane](https://bgezer.com/writing/turning-plane/) - Why neither a cup of water nor a phone can feel a plane bank, and how a gyroscope puts it right.
 
 
 ## Psychology
