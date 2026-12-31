@@ -47,6 +47,7 @@ Notable authors in the field include Bret Victor, Nicky Case, Vi Hart, Dan Shiff
 * [Math Insight](http://mathinsight.org/) - Copious interactive diagrams and ingenious experiments with digital publishing.
 * [Circles Sines and Signals](http://jackschaedler.github.io/circles-sines-signals/) - Compact primer on digital signal processing.
 * [Epiplexis](https://epiplexis.xyz/) - Interactive videos on a variety of math topics
+* [Foldscape](https://foldscape.zauberware.com/) - Atlas of 48 mathematical ideas, from the Mandelbrot set to Gödel's incompleteness theorems, each a short illustrated essay with an interactive explorer.
 
 
 ### Statistics And Probability
