@@ -244,6 +244,7 @@ Notable authors in the field include Bret Victor, Nicky Case, Vi Hart, Dan Shiff
 * [marimo](marimo.io) - A framework for building interactive notebooks.
   * [marimo Notebook Gallery](https://marimo.io/gallery/): Collection of interactive notebooks.
   * [marimo Community Cloud](https://marimo.new): Online marimo framework editor, powered using WASM + Pyodide.
+* [BotsTest AI Lab](https://ai.botstest.com/) - Free interactive browser 3D robotics and control-engineering lab with 74 robot models, 41 tiered tasks, and real-time PID/LQR/MPC/ADRC tuning.
 
 
 ## Books And Essays
