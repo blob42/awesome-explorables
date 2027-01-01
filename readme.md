@@ -169,7 +169,7 @@ Notable authors in the field include Bret Victor, Nicky Case, Vi Hart, Dan Shiff
 * [Waveforms](https://pudding.cool/2018/02/waveforms/) - Let's Learn About Waveforms.
 * [Math and Physics Applets](https://www.falstad.com/mathphysics.html) - Various interactive educational applets. By Paul Falstad.
 * [Electronics Circuit Simulator](https://www.falstad.com/circuit/) - Electronics circuit simulator also available in an offline version.
-
+* [Projectile Motion](https://kokomumu.com/lessons/physics/motion-in-a-plane/projectile-motion) - Change the angle, speed, height and air resistance, and see how the path, range and flight time respond.
 
 ## Psychology
 *[&#8593; top](#contents)*
